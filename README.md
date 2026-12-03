@@ -1,5 +1,13 @@
 # Spring AI Alibaba Graph
 
+## Build from source
+
+Use JDK 17 or later and the Maven wrapper from the repository root.
+
+```sh
+./mvnw clean package -DskipTests
+```
+
 ## What's Spring AI Alibaba Graph
 
 Spring AI Alibaba Graph is a **workflow and multi-agent framework** for Java developers to build complex applications composed of multiple AI models or steps.
